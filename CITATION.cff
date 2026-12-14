@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the article below."
+title: "Prior Scene Context Shapes the Neural Dynamics of Face Detection: code and data"
+type: software
+license: MIT
+repository-code: "https://github.com/VCCN-lab/scene-context-face-detection-eeg"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25074710
+    description: "The dataset (Zenodo)"
+authors:
+  - family-names: Tasliyurt-Celebi
+    given-names: Sule
+    affiliation: "Department of Psychology, Justus Liebig University Giessen, Giessen, Germany"
+  - family-names: Kaiser
+    given-names: Daniel
+    affiliation: "Department of Computer Science, Justus Liebig University Giessen, Giessen, Germany"
+  - family-names: Dobs
+    given-names: Katharina
+    affiliation: "Department of Computer Science, Justus Liebig University Giessen, Giessen, Germany"
+preferred-citation:
+  type: article
+  title: "Prior Scene Context Shapes the Neural Dynamics of Face Detection"
+  journal: "Journal of Neurophysiology"
+  authors:
+    - family-names: Tasliyurt-Celebi
+      given-names: Sule
+    - family-names: Kaiser
+      given-names: Daniel
+    - family-names: Dobs
+      given-names: Katharina

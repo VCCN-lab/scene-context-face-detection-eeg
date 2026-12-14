@@ -1,0 +1,17 @@
+.DS_Store
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/
+venv/
+
+# The released dataset, downloaded from Zenodo by code/fetch_data.py (or
+# written by code/export_data.py).
+/data/
+
+# Results written by a rerun; the released ones are in data/derivatives/.
+/derivatives/
+
+# Built Apptainer images
+*.sif
